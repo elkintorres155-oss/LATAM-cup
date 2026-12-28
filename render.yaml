@@ -3,9 +3,6 @@ services:
     name: latam-cup
     runtime: node
     plan: free
-    buildCommand: node --check server.js
-    startCommand: node server.js
-    healthCheckPath: /health
-    envVars:
-      - key: ADMIN_KEY
-        generateValue: true
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
